@@ -1,5 +1,28 @@
 <div align="center">
 
+<img src="./assets/header.png" width="100%" alt="Anas Alsuleiman - Developer Portfolio"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2500&pause=800&color=55C8FF&center=true&vCenter=true&width=750&height=55&lines=SOFTWARE+ENGINEERING+STUDENT;FLUTTER+%26+DART+DEVELOPER;C%2B%2B+%7C+C%23+%7C+JAVA+%7C+LUA;COMPUTER+GRAPHICS+%26+NETWORKING;ALWAYS+LEARNING.+ALWAYS+BUILDING." alt="Animated roles"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/FOCUS-Software%20Engineering-101B38?style=for-the-badge&logo=github&logoColor=55C8FF"/>
+<img src="https://img.shields.io/badge/MOBILE-Flutter-101B38?style=for-the-badge&logo=flutter&logoColor=55C8FF"/>
+<img src="https://img.shields.io/badge/GRAPHICS-OpenGL-101B38?style=for-the-badge&logo=opengl&logoColor=55C8FF"/>
+
+<br/><br/>
+
+<a href="https://github.com/anasalsoliman929-hue">
+<img src="https://img.shields.io/badge/GitHub-Visit%20My%20Repositories-18233B?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+<div align="center">
+
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=3000&pause=900&color=7C9CFF&center=true&vCenter=true&width=700&height=70&lines=ANAS+ALSULEIMAN;Flutter+Developer;Software+Engineering+Student;Exploring+OpenGL+%26+Networking" alt="Animated introduction" />
 
 <h3>Software Engineer in Progress</h3>
