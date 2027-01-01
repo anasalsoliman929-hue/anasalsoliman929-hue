@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.png" width="100%" alt="Anas Alsuleiman - Developer Portfolio"/>
+<img src="./assets/header.jpg" width="100%" alt="Anas Alsuleiman - Developer Portfolio"/>
 
 <br/>
 
